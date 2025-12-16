@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/6321f8b59c.js" crossorigin="anonymous"></script>
+    <script src="/script.js"></script>
+</head>
+
+<body>
+    <div class="main-container">
+
+        <!--Header-->
+        <header>
+            <div class="top-nav ct-container">
+                <i class="fa-solid fa-magnifying-glass search hvr" id="searchIcon"></i>
+                <img class="logo" src="/images/logo.svg" alt="logo">
+                <i class="fa-regular fa-circle-user user hvr" id="userIcon"></i>
+            </div>
+        </header>
+
+        <!--Search Overlay-->
+        <div id="searchOverlay" class="overlay">
+            <span id="closeSearch" class="close-btn">×</span>
+            <div class="panel">
+                <div class="search-box">
+                    <input type="text">
+                    <button type="submit"><i class="fa fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <!--Login Modal-->
+        <div id="loginOverlay" class="modal-overlay">
+            <span id="closeLogin" class="close-btn">×</span>
+            <div class="modal">
+                <form>
+                    <label>Username or Email Address</label>
+                    <input type="text">
+                    <label>Password</label>
+                    <input type="password">
+                    <div class="remember">
+                        <span>
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember Me</label>
+                        </span>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">Log In</button>
+                </form>
+            </div>
+        </div>
+
+        <!--Sticky Navbar-->
+        <div class="nav-sentinel"></div>
+        <div class="sticky-nav">
+            <div class="bottom-nav ct-container">
+                <div class="contact">
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook hvr"></i></a>
+                    <a href="https://in.linkedin.com/"><i class="fa-brands fa-square-x-twitter hvr"></i></a>
+                    <a href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram hvr"></i></a>
+                </div>
+                <nav>
+                    <ul>
+                        <li class="dp-inline"><a href="/Home Page/index.html" class="hvr">Home</a></li>
+                        <li class="dp-inline"><a href="#" class="clr">Recipes</a></li>
+                        <li class="dp-inline"><a href="#" class="hvr">About</a></li>
+                        <li class="dp-inline"><a href="#" class="hvr">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="btn">
+                    <button>Sign Up</button>
+                </div>
+            </div>
+        </div>
+
+        <!--Recipe Page-->
+        <div class="recipe-content">
+            <div class="header">
+                <div class="recipe-header">
+                    <h1>Recipes</h1>
+                    <p>Macaroon I love ice cream bear claw icing jelly beans jelly-o gingerbread cookie. Tootsie
+                        roll
+                        gummi bears liquorice brownie candy canes candy canes I love soufflé bear claw.</p>
+                    <div class="short-nav">
+                        <span class="first">
+                            <a href="#">Home</a>
+                            <img width="12" height="12" src="https://img.icons8.com/ios-glyphs/12/4D4D4D/forward.png"
+                                alt="forward" />
+                        </span>
+                        <span class="second">Recipes</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-color">
+                <div class="recipe-posts">
+                    <div class="first-page">
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img1.jpg" alt="one">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Aperitives</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Topping Marzipan Tart Cheesecake Sweet Lollipop</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img2.jpg" alt="two">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Pizzas</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Topping Carrot Cake Jujubes Lemon Drops</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img3.jpg" alt="three">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Aperitives</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Muffin Donut Soufflé Piebear Claw Croissant</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img4.jpg" alt="four">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Salads</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Bearclaw Dragée Sweet Rolloat Mosering</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img5.jpg" alt="five">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Aperitives</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Gingerbread Donut Bear Claw Powder</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img6.jpg" alt="six">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Deserts</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Sweet roll chupa chups halvah muffin</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img7.jpg" alt="two">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Soups</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Tootsie Donut Fruitcake Gummies</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img8.jpeg" alt="two">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Deserts</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Blueberry Buttermilk Pancakes</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img9.jpg" alt="two">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Salads</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Fennel Slaw with Mint Vinaigrette</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="second-page">
+                        <div class="card">
+                            <div class="image">
+                                <img src="/images/img9.jpg" alt="two">
+                            </div>
+                            <div class="content">
+                                <div class="category">
+                                    <a href="#">Salads</a>
+                                </div>
+                                <div class="title">
+                                    <h2><a href="#">Fennel Slaw with Mint Vinaigrette</a></h2>
+                                </div>
+                                <div class="person-info">
+                                    <div class="author">
+                                        <a href="#">
+                                            <img src="/images/author.png" alt="author">
+                                            <span>Amie</span>
+                                            <span class="dot">.</span>
+                                        </a>
+                                    </div>
+                                    <div class="date">
+                                        <time datetime="2021-04-16T17:08:21+00:00">April 16, 2021</time>
+                                    </div>
+                                </div>
+                                <div class="reaction">
+                                    <div class="like">
+                                        <i class="fa-regular fa-heart"></i>
+                                        <span>Like</span>
+                                    </div>
+                                    <div class="comment">
+                                        <i class="fa-regular fa-comment"></i>
+                                        <span>Comment</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-pagination">
+                    <div class="page">
+                        <span>1</span>
+                        <a href="#">2</a>
+                    </div>
+                    <div class="next">
+                        <a href="#">Next <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--Footer-->
+        <div class="footer">
+            <div class="info">
+                <div class="meet display">
+                    <h3>Meet Tasty</h3>
+                    <ul>
+                        <li><a href="#">Introduction</a></li>
+                        <li><a href="#">Recipes</a></li>
+                        <li><a href="#">Our Chefs</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Roadmaps</a></li>
+                    </ul>
+                </div>
+                <div class="Links display">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li><a href="#">Introduction</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">App Features</a></li>
+                        <li><a href="#">Cookies Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="contact display">
+                    <h3>Contact Us</h3>
+                    <div class="text">
+                        <p>Mattis ullamcorper velit sed ullamcorper.</p>
+                        <p>Phone: (+63) 555 1212<br>Fax: (+63) 555 0100</p>
+                        <p>Need help or have a question?<br>Contact us at: info@contact.com</p>
+                    </div>
+                </div>
+                <div class="app display">
+                    <h3>Download Our App</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                    <p>Seddo eiusmod tempor incididunt ut labore et dolore magna.</p>
+                    <div class="app_images">
+                        <img src="/images/app-store.png" alt="app">
+                        <img src="/images/google-play.png" alt="google">
+                    </div>
+                </div>
+            </div>
+            <div class="bottom">
+                <div class="copyright">
+                    Copyright © 2025 - WordPress Theme by <a href="#">Harsimran Kaur</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
